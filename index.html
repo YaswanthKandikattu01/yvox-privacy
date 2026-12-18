@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — YVox — (YK)</title>
+  <style>
+    :root {
+      --bg-page: #060a14;
+      --bg-surface: #0f172a;
+      --bg-surface-elevated: #162036;
+      --bg-callout: rgba(37, 99, 235, 0.1);
+      --border-subtle: rgba(148, 163, 184, 0.16);
+      --border-accent: rgba(59, 130, 246, 0.35);
+      --brand-blue: #2563eb;
+      --brand-blue-dark: #1d4ed8;
+      --brand-blue-light: #60a5fa;
+      --brand-cyan: #38bdf8;
+      --text-primary: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --success-bg: rgba(16, 185, 129, 0.12);
+      --success-border: rgba(16, 185, 129, 0.35);
+      --success-text: #6ee7b7;
+      --warn-bg: rgba(245, 158, 11, 0.12);
+      --warn-border: rgba(245, 158, 11, 0.35);
+      --warn-text: #fcd34d;
+      --shadow-card: 0 20px 50px rgba(2, 6, 23, 0.45);
+      --radius-lg: 20px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, Roboto, Helvetica, Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(920px 460px at 14% -4%, rgba(37, 99, 235, 0.19), transparent 65%),
+        radial-gradient(720px 400px at 86% 0%, rgba(56, 189, 248, 0.09), transparent 60%),
+        var(--bg-page);
+    }
+
+    a {
+      color: var(--brand-blue-light);
+      text-decoration: none;
+    }
+
+    a:hover,
+    a:focus-visible {
+      text-decoration: underline;
+      outline: 2px solid var(--brand-blue-light);
+      outline-offset: 2px;
+      border-radius: 4px;
+    }
+
+    code {
+      font-family: var(--font-mono);
+      font-size: 0.86em;
+      background: rgba(148, 163, 184, 0.14);
+      border: 1px solid rgba(148, 163, 184, 0.18);
+      color: #e2e8f0;
+      padding: 0.12em 0.42em;
+      border-radius: 6px;
+      word-break: break-word;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--brand-blue);
+      color: #ffffff;
+      padding: 10px 16px;
+      z-index: 100;
+      border-radius: 0 0 8px 0;
+      font-weight: 600;
+    }
+
+    .skip-link:focus {
+      left: 12px;
+      top: 12px;
+    }
+
+    /* Sticky Glass Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      background: rgba(6, 10, 20, 0.84);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .topbar-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--text-primary);
+      text-decoration: none;
+    }
+
+    .brand:hover {
+      text-decoration: none;
+    }
+
+    .brand-title {
+      font-size: 1.06rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .brand-tag {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--brand-blue-light);
+      background: rgba(37, 99, 235, 0.16);
+      border: 1px solid var(--border-accent);
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+
+    .topbar-meta {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* Hero */
+    .hero {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 48px 24px 28px;
+    }
+
+    .hero-card {
+      background: linear-gradient(155deg, rgba(22, 32, 54, 0.92), rgba(15, 23, 42, 0.96));
+      border: 1px solid var(--border-accent);
+      border-radius: var(--radius-lg);
+      padding: 38px 38px 34px;
+      box-shadow: var(--shadow-card);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-card::after {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--brand-blue), var(--brand-cyan), var(--brand-blue));
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--brand-blue-light);
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 14px;
+      font-size: clamp(1.9rem, 3.6vw, 2.6rem);
+      line-height: 1.16;
+      letter-spacing: -0.025em;
+      color: var(--text-primary);
+    }
+
+    .hero-lead {
+      margin: 0 0 26px;
+      max-width: 780px;
+      font-size: 1.04rem;
+      color: var(--text-secondary);
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .summary-pill {
+      background: rgba(6, 10, 20, 0.56);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 15px 16px;
+    }
+
+    .summary-pill strong {
+      display: block;
+      font-size: 0.88rem;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+    }
+
+    .summary-pill span {
+      display: block;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      line-height: 1.48;
+    }
+
+    /* Main Layout */
+    .layout {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 12px 24px 72px;
+      display: grid;
+      grid-template-columns: 270px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+
+    .toc {
+      position: sticky;
+      top: 78px;
+      max-height: calc(100vh - 96px);
+      overflow-y: auto;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 18px;
+    }
+
+    .toc-title {
+      margin: 0 0 10px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .toc ol {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .toc a {
+      display: block;
+      padding: 5px 10px;
+      border-radius: var(--radius-sm);
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .toc a:hover {
+      background: rgba(37, 99, 235, 0.15);
+      color: var(--text-primary);
+      text-decoration: none;
+    }
+
+    .content {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      min-width: 0;
+    }
+
+    .policy-section {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 28px 30px;
+      scroll-margin-top: 84px;
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+
+    .policy-section h2 {
+      margin: 0 0 14px;
+      font-size: 1.3rem;
+      letter-spacing: -0.015em;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      gap: 11px;
+    }
+
+    .section-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 30px;
+      height: 30px;
+      padding: 0 6px;
+      border-radius: 8px;
+      background: rgba(37, 99, 235, 0.2);
+      border: 1px solid var(--border-accent);
+      color: var(--brand-blue-light);
+      font-size: 0.82rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .policy-section h3 {
+      margin: 18px 0 8px;
+      font-size: 1.01rem;
+      color: var(--text-primary);
+    }
+
+    .policy-section p {
+      margin: 0 0 12px;
+      color: var(--text-secondary);
+      font-size: 0.96rem;
+    }
+
+    .policy-section p:last-child {
+      margin-bottom: 0;
+    }
+
+    .policy-section ul,
+    .policy-section ol {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    .policy-section li {
+      margin-bottom: 8px;
+    }
+
+    .policy-section li:last-child {
+      margin-bottom: 0;
+    }
+
+    .callout {
+      margin-top: 14px;
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      background: var(--bg-callout);
+      border: 1px solid var(--border-accent);
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+    }
+
+    .callout.success {
+      background: var(--success-bg);
+      border-color: var(--success-border);
+      color: #d1fae5;
+    }
+
+    .callout.warn {
+      background: var(--warn-bg);
+      border-color: var(--warn-border);
+      color: #fef3c7;
+    }
+
+    .callout strong {
+      color: var(--text-primary);
+    }
+
+    .callout.success strong {
+      color: var(--success-text);
+    }
+
+    .callout.warn strong {
+      color: var(--warn-text);
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin-top: 14px;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 600px;
+      font-size: 0.9rem;
+    }
+
+    th,
+    td {
+      text-align: left;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border-subtle);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--bg-surface-elevated);
+      color: var(--text-primary);
+      font-weight: 600;
+      font-size: 0.82rem;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+
+    td {
+      color: var(--text-secondary);
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .badge-local {
+      background: var(--success-bg);
+      border: 1px solid var(--success-border);
+      color: var(--success-text);
+    }
+
+    .badge-conditional {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      color: var(--warn-text);
+    }
+
+    .badge-onetime {
+      background: rgba(37, 99, 235, 0.16);
+      border: 1px solid var(--border-accent);
+      color: var(--brand-blue-light);
+    }
+
+    footer {
+      border-top: 1px solid var(--border-subtle);
+      background: rgba(6, 10, 20, 0.92);
+      padding: 28px 24px 40px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.86rem;
+    }
+
+    footer p {
+      margin: 4px 0;
+    }
+
+    @media (max-width: 960px) {
+      .summary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .layout {
+        grid-template-columns: 1fr;
+      }
+
+      .toc {
+        position: static;
+        max-height: none;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding: 28px 16px 18px;
+      }
+
+      .hero-card {
+        padding: 24px 20px;
+      }
+
+      .layout {
+        padding: 8px 16px 48px;
+      }
+
+      .policy-section {
+        padding: 22px 18px;
+      }
+
+      .summary-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to privacy policy</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">
+        <!-- YVox Emblem matching extension/icons/icon128.png -->
+        <svg width="34" height="34" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="128" height="128" rx="28" fill="#2563EB" />
+          <rect x="49" y="24" width="30" height="48" rx="15" fill="#FFFFFF" />
+          <path d="M35 58C35 74.0163 47.9837 87 64 87C80.0163 87 93 74.0163 93 58" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" />
+          <path d="M64 87V104" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" />
+          <path d="M47 104H81" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" />
+        </svg>
+        <span class="brand-title">
+          YVox — (YK)
+          <span class="brand-tag">Privacy Policy</span>
+        </span>
+      </a>
+      <div class="topbar-meta">Effective Date: December 18, 2026 &middot; Extension v1.0.0</div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-label="Privacy policy summary">
+      <div class="hero-card">
+        <div class="eyebrow">Chrome Web Store &amp; Windows Companion Disclosure</div>
+        <h1>Privacy Policy for YVox — (YK)</h1>
+        <p class="hero-lead">
+          <strong>YVox — (YK)</strong> is a push-to-talk and hands-free voice typing Chrome extension with an optional
+          Windows desktop companion (<strong>VoiceType</strong> / <code>YVoxDesktop.exe</code>), developed by
+          <strong>Yaswanth Kandikattu</strong>. This Privacy Policy documents accurately how microphone audio,
+          dictated text, keyboard shortcuts, settings, and browser permissions work based strictly on the product's
+          implemented architecture.
+        </p>
+
+        <div class="summary-grid">
+          <div class="summary-pill">
+            <strong>On-Device Primary ASR</strong>
+            <span>NVIDIA Parakeet TDT 0.6B v2 ONNX runs locally in your browser (WebGPU / WASM) once downloaded.</span>
+          </div>
+          <div class="summary-pill">
+            <strong>Web Speech Fallback</strong>
+            <span>If local Parakeet is uncached or unavailable, Chrome's Web Speech API may process speech via Google.</span>
+          </div>
+          <div class="summary-pill">
+            <strong>Local Grammar Server</strong>
+            <span>Grammar &amp; spelling checks use local LanguageTool (<code>127.0.0.1:8081</code>) by default.</span>
+          </div>
+          <div class="summary-pill">
+            <strong>Zero Telemetry Servers</strong>
+            <span>No developer analytics, no crash-reporting servers, no ad SDKs, and no sale of user data.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="layout">
+      <nav class="toc" aria-label="Table of contents">
+        <p class="toc-title">Sections (1–19)</p>
+        <ol>
+          <li><a href="#sec-1">1. Introduction</a></li>
+          <li><a href="#sec-2">2. Application Overview</a></li>
+          <li><a href="#sec-3">3. Information Collected</a></li>
+          <li><a href="#sec-4">4. Microphone &amp; Audio Usage</a></li>
+          <li><a href="#sec-5">5. Speech Recognition &amp; Transcription</a></li>
+          <li><a href="#sec-6">6. Grammar &amp; Spelling Correction</a></li>
+          <li><a href="#sec-7">7. Local Data Processing</a></li>
+          <li><a href="#sec-8">8. Data Storage &amp; Retention</a></li>
+          <li><a href="#sec-9">9. Third-Party Services</a></li>
+          <li><a href="#sec-10">10. Data Sharing &amp; Disclosure</a></li>
+          <li><a href="#sec-11">11. Browser Permissions</a></li>
+          <li><a href="#sec-12">12. Windows Companion Application</a></li>
+          <li><a href="#sec-13">13. Keyboard Shortcut Handling</a></li>
+          <li><a href="#sec-14">14. Data Security</a></li>
+          <li><a href="#sec-15">15. User Privacy Rights</a></li>
+          <li><a href="#sec-16">16. Children's Privacy</a></li>
+          <li><a href="#sec-17">17. Changes to the Privacy Policy</a></li>
+          <li><a href="#sec-18">18. Developer Contact Information</a></li>
+          <li><a href="#sec-19">19. Effective Date</a></li>
+        </ol>
+      </nav>
+
+      <div id="main-content" class="content">
+        <section id="sec-1" class="policy-section">
+          <h2><span class="section-num">1</span>Introduction</h2>
+          <p>
+            This Privacy Policy explains how <strong>YVox — (YK)</strong> ("YVox", "the Extension") and its optional
+            Windows desktop companion application (<strong>VoiceType</strong> / <code>YVoxDesktop.exe</code>) handle
+            information when you install and use our voice dictation software.
+          </p>
+          <p>
+            YVox is engineered around local-first processing so you can speak customer replies, emails, documents, and
+            messages with full clarity on what stays on your computer versus what may trigger an external network call.
+          </p>
+        </section>
+
+        <section id="sec-2" class="policy-section">
+          <h2><span class="section-num">2</span>Application Overview</h2>
+          <p>YVox consists of two cooperating components running on your device:</p>
+          <ul>
+            <li>
+              <strong>Google Chrome Extension (Manifest V3):</strong> Captures microphone input inside an offscreen
+              worker (<code>offscreen.html</code>), runs audio denoising and speech recognition, and inserts text into
+              focused web fields via <code>content.js</code>.
+            </li>
+            <li>
+              <strong>Optional Windows Companion (<code>YVoxDesktop.exe</code> &amp; <code>YVoxHost.exe</code>):</strong>
+              Connects to Chrome strictly over local Chrome Native Messaging (<code>com.voicetype.host</code>) and
+              loopback TCP (<code>127.0.0.1:47891</code>) to provide global keyboard shortcuts, a cursor-side status pill,
+              local LanguageTool grammar correction, and desktop fallback text insertion.
+            </li>
+          </ul>
+        </section>
+
+        <section id="sec-3" class="policy-section">
+          <h2><span class="section-num">3</span>Information Collected</h2>
+          <p>YVox only handles information directly required to deliver user-triggered voice typing:</p>
+          <ul>
+            <li>
+              <strong>Optional First Name (<code>userName</code>):</strong> During onboarding (<code>setup.html</code>) or
+              popup settings (<code>popup.html</code>), you may optionally enter your first name. Only the first token is
+              kept locally in <code>chrome.storage.local</code> and passed locally over Native Messaging to personalize
+              the overlay prompt (<code>"Hey &lt;Name&gt;, you can speak now"</code>).
+            </li>
+            <li>
+              <strong>User Preferences &amp; Custom Vocabulary:</strong> Keyboard shortcuts (<code>shortcut</code>,
+              <code>handsFreeShortcut</code>), selected microphone ID (<code>micDeviceId</code>), preferred language
+              (<code>language</code>), toggles (<code>audioFeedback</code>, <code>keepMicWarm</code>,
+              <code>removeFillerWords</code>, <code>appendTrailingSpace</code>), custom replacement words
+              (<code>customWords</code>), and audio pipeline parameters (<code>audioPipelineConfig</code>).
+            </li>
+            <li>
+              <strong>Transient Dictation Audio &amp; Transcripts:</strong> Processed in memory during active dictation
+              sessions and inserted at your active cursor.
+            </li>
+            <li>
+              <strong>Active Element Caret / Window Context:</strong> When you trigger dictation, <code>content.js</code>
+              reads the focused element's tag/type and caret screen rectangle (<code>GET_CARET_RECT</code>) to position
+              the status overlay and insert text (<code>INSERT_TEXT</code>). When dictating into desktop applications,
+              the companion reads the foreground window handle and title in memory solely to restore focus before pasting.
+            </li>
+          </ul>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Data Category</th>
+                  <th>Purpose</th>
+                  <th>Where Stored / Processed</th>
+                  <th>Transmitted Externally?</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Microphone Audio</strong></td>
+                  <td>Speech-to-text transcription when dictation is triggered</td>
+                  <td>Browser RAM (WebGPU/WASM Parakeet + RNNoise + Silero VAD); discarded after utterance</td>
+                  <td>
+                    <span class="badge badge-local">Local Primary</span>
+                    <br /><small>Chrome Web Speech fallback only when local Parakeet is uncached/unavailable</small>
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>Dictated Transcripts</strong></td>
+                  <td>Formatting, grammar check, and cursor insertion</td>
+                  <td>Local memory &amp; local LanguageTool (<code>127.0.0.1:8081</code>); not logged or saved</td>
+                  <td>
+                    <span class="badge badge-local">Local Default</span>
+                    <br /><small>Only leaves device if you change <code>grammar_server_url</code> manually</small>
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>Optional First Name &amp; Preferences</strong></td>
+                  <td>Greeting personalization and dictation settings</td>
+                  <td><code>chrome.storage.local</code> &amp; <code>%APPDATA%\VoiceType\settings.json</code></td>
+                  <td><span class="badge badge-local">Never Shared</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Speech Model Weights</strong></td>
+                  <td>Offline on-device ASR</td>
+                  <td>Browser <code>IndexedDB</code> (<code>parakeet-cache-db</code>)</td>
+                  <td><span class="badge badge-onetime">Downloaded from Hugging Face</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Operational Logs</strong></td>
+                  <td>Local latency &amp; error diagnostics</td>
+                  <td><code>%APPDATA%\VoiceType\logs\voicetype.log</code> (char/word counts only; no speech text)</td>
+                  <td><span class="badge badge-local">Local Only</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="sec-4" class="policy-section">
+          <h2><span class="section-num">4</span>Microphone &amp; Audio Usage</h2>
+          <p>
+            Microphone access requires your explicit Chrome permission grant and is only used to transcribe your speech
+            when you activate Push-to-Talk (default hold <code>Alt</code>) or Hands-Free mode (default <code>Alt + W</code>).
+          </p>
+          <ul>
+            <li>
+              <strong>Audio Pipeline:</strong> Audio is captured at 16 kHz via an <code>AudioWorklet</code>
+              (<code>pcm_worklet.js</code>), passed through a 90 Hz Butterworth high-pass filter, denoised locally with an
+              off-thread <strong>RNNoise</strong> WebAssembly worker (<code>noise_worker.js</code>), and gated by
+              <strong>Silero VAD v5</strong> (<code>silero_vad_v5.onnx</code>).
+            </li>
+            <li>
+              <strong>Keep-Mic-Warm Option:</strong> If you enable <code>keepMicWarm</code>, Chrome keeps the audio stream
+              initialized to eliminate startup delay, but incoming frames are discarded unless an active dictation session
+              is running.
+            </li>
+            <li>
+              <strong>Optional Local Debug Audio Flag (Disabled by Default):</strong> Saving audio to disk is disabled by
+              default (<code>debugSaveAudio: false</code> in <code>audio_config.json</code> and
+              <code>audio_debug_save: false</code> in desktop settings). WAV clips are written under
+              <code>%APPDATA%\VoiceType\debug_audio</code> only if a user or developer explicitly enables debug mode
+              (e.g., <code>VOICETYPE_DEBUG_SAVE_AUDIO</code>).
+            </li>
+          </ul>
+        </section>
+
+        <section id="sec-5" class="policy-section">
+          <h2><span class="section-num">5</span>Speech Recognition &amp; Transcription</h2>
+          <h3>NVIDIA Parakeet TDT On-Device Integration</h3>
+          <p>
+            YVox's primary transcription engine uses NVIDIA's open-weight <strong>Parakeet TDT 0.6B v2</strong> model
+            converted to ONNX (<code>ysdede/parakeet-tdt-0.6b-v2-onnx</code>) and executed locally inside the extension's
+            offscreen document via <code>onnxruntime-web</code> (WebGPU <code>fp16</code> or WebAssembly <code>int8</code>).
+            All bundled WASM and JavaScript runtime files run locally inside the extension with no remote script loading.
+          </p>
+
+          <div class="callout warn">
+            <strong>Web Speech API Fallback Disclosure:</strong>
+            If the Parakeet ONNX model is still downloading, not yet cached in IndexedDB, or cannot initialize on your
+            system, YVox falls back to Chrome's native Web Speech API
+            (<code>SpeechRecognition</code> / <code>webkitSpeechRecognition</code>). When Web Speech API fallback is
+            active, Google Chrome processes microphone audio using Google's speech recognition infrastructure in
+            accordance with Google's Privacy Policy.
+          </div>
+        </section>
+
+        <section id="sec-6" class="policy-section">
+          <h2><span class="section-num">6</span>Grammar &amp; Spelling Correction</h2>
+          <p>When paired with the Windows companion application, YVox processes dictated text through three layers:</p>
+          <ol>
+            <li>
+              <strong>Deterministic In-Memory Cleanup (<code>handy_text.py</code> &amp; <code>formatter.py</code>):</strong>
+              Removes filler words (if enabled), applies your local <code>customWords</code> replacements, and formats
+              spoken punctuation and capitalization in memory.
+            </li>
+            <li>
+              <strong>Local LanguageTool Server (Default):</strong> Sends completed utterances to a local LanguageTool
+              Java service on loopback HTTP <code>http://127.0.0.1:8081/v2/check</code>. Under the default settings, text
+              is never sent to <code>api.languagetool.org</code> or any remote grammar API. Advanced users can modify
+              <code>grammar_server_url</code> in desktop settings; if set to an external server, dictated text will be sent
+              to that user-configured URL.
+            </li>
+            <li>
+              <strong>Optional Local AI Rewriter (Disabled by Default):</strong> An optional CoEdIT module
+              (<code>coedit_enabled: false</code>, model <code>grammarly/coedit-large</code>) is included in the codebase
+              for users who manually install local PyTorch/Transformers dependencies and enable it. If enabled, model
+              weights are downloaded from Hugging Face and inference runs locally.
+            </li>
+          </ol>
+        </section>
+
+        <section id="sec-7" class="policy-section">
+          <h2><span class="section-num">7</span>Local Data Processing</h2>
+          <p>
+            All core product paths — audio filtering, RNNoise denoising, Silero VAD segmentation, cached Parakeet speech
+            recognition, native messaging IPC, deterministic formatting, and default LanguageTool grammar checks — execute
+            on your local computer. No voice data or transcripts are routed through any developer-owned backend.
+          </p>
+        </section>
+
+        <section id="sec-8" class="policy-section">
+          <h2><span class="section-num">8</span>Data Storage &amp; Retention</h2>
+          <ul>
+            <li>
+              <strong>Chrome Extension Storage (<code>chrome.storage.local</code>):</strong> Stores user shortcuts,
+              microphone device ID, UI toggles, language preference, custom words, audio config, hardware tier flags
+              (<code>parakeetVerifiedTier</code>, <code>parakeetForceWasm</code>), and optional first name until you
+              clear storage or uninstall the extension.
+            </li>
+            <li>
+              <strong>Browser Model Cache (<code>IndexedDB</code>):</strong> Stores downloaded Parakeet ONNX model weights
+              in <code>parakeet-cache-db</code> (<code>file-store</code>) locally for offline reuse.
+            </li>
+            <li>
+              <strong>Windows Companion Configuration &amp; Logs:</strong> Settings persist locally in
+              <code>%APPDATA%\VoiceType\settings.json</code>. Operational logs are written to rotating files at
+              <code>%APPDATA%\VoiceType\logs\voicetype.log</code> (2 MB max per file, 3 backups). Logs record timing
+              metrics and transcript length summaries (<code>chars=N, words=N</code>) — <strong>spoken transcript words
+              are never written to log files</strong>.
+            </li>
+          </ul>
+        </section>
+
+        <section id="sec-9" class="policy-section">
+          <h2><span class="section-num">9</span>Third-Party Services</h2>
+          <ul>
+            <li>
+              <strong>Hugging Face (<code>huggingface.co</code>, <code>*.hf.co</code>, <code>*.huggingface.co</code>):</strong>
+              Contacted solely to download static open-weight Parakeet ONNX files (and optional CoEdIT weights only if
+              manually enabled). YVox does not send voice audio, transcripts, or personal details to Hugging Face.
+            </li>
+            <li>
+              <strong>Google Chrome Web Speech API (Fallback Only):</strong> Used only when local Parakeet ASR is
+              unavailable or not yet cached.
+            </li>
+            <li>
+              <strong>No Analytics, Crash Beacons, or Ads:</strong> YVox embeds zero third-party telemetry, tracking pixels,
+              crash-upload SDKs, or advertising services.
+            </li>
+          </ul>
+        </section>
+
+        <section id="sec-10" class="policy-section">
+          <h2><span class="section-num">10</span>Data Sharing &amp; Disclosure</h2>
+          <div class="callout success">
+            <strong>Chrome Web Store Limited Use Compliance:</strong>
+            The use of information received from Chrome APIs and user microphone input adheres strictly to the Chrome Web
+            Store User Data Policy, including the Limited Use requirements. YVox accesses user inputs solely to perform
+            user-initiated voice dictation and text insertion.
+          </div>
+          <p>
+            We do <strong>not</strong> sell, rent, trade, or transfer user data to third parties for advertising, data
+            brokering, creditworthiness, or profiling. Data leaves your machine only when Chrome's built-in Web Speech
+            fallback runs, when downloading static model weights from Hugging Face, or if you explicitly configure a
+            non-local <code>grammar_server_url</code>.
+          </p>
+        </section>
+
+        <section id="sec-11" class="policy-section">
+          <h2><span class="section-num">11</span>Browser Permissions</h2>
+          <ul>
+            <li>
+              <code>offscreen</code>: Runs the microphone capture AudioWorklet and local ONNX speech recognizer in an
+              offscreen document without keeping the popup window open.
+            </li>
+            <li>
+              <code>storage</code> &amp; <code>unlimitedStorage</code>: Persists local preferences in
+              <code>chrome.storage.local</code> and caches large Parakeet ONNX model weights in browser
+              <code>IndexedDB</code>.
+            </li>
+            <li>
+              <code>nativeMessaging</code>: Communicates locally with <code>com.voicetype.host</code> for global
+              shortcuts, pill overlay updates, and LanguageTool grammar correction.
+            </li>
+            <li>
+              <code>host_permissions</code> (<code>huggingface.co</code> / <code>*.hf.co</code>): Permits downloading
+              open-source Parakeet ONNX model weights into local storage.
+            </li>
+            <li>
+              <strong>Content Scripts (<code>&lt;all_urls&gt;</code>, <code>all_frames: true</code>):</strong> Injects
+              <code>content.js</code> so you can dictate into active <code>&lt;input&gt;</code>,
+              <code>&lt;textarea&gt;</code>, and <code>contenteditable</code> fields across any webpage and position the
+              floating dictation pill near your text caret. It does not scrape web pages or track browsing history.
+            </li>
+          </ul>
+        </section>
+
+        <section id="sec-12" class="policy-section">
+          <h2><span class="section-num">12</span>Windows Companion Application</h2>
+          <p>
+            The optional Windows companion (<code>YVoxDesktop.exe</code> / <code>YVoxHost.exe</code>) communicates solely
+            over local standard I/O Native Messaging and loopback TCP (<code>127.0.0.1:47891</code>).
+          </p>
+          <ul>
+            <li>
+              <strong>Clipboard Fallback (<code>text_inserter.py</code>):</strong> When direct DOM insertion is unavailable
+              (such as native Windows apps or restricted rich-text editors), the companion places your dictated text onto the
+              Windows clipboard, sends <code>Ctrl+V</code>, and restores your previous clipboard contents after
+              approximately 300 ms when <code>restore_clipboard</code> is enabled (enabled by default).
+            </li>
+            <li>
+              <strong>Target Window Awareness:</strong> Reads the active foreground window handle and title temporarily in
+              RAM to keep the floating overlay aligned and return focus before pasting. Window titles are never saved or
+              transmitted.
+            </li>
+          </ul>
+        </section>
+
+        <section id="sec-13" class="policy-section">
+          <h2><span class="section-num">13</span>Keyboard Shortcut Handling</h2>
+          <p>
+            The Windows companion runs <code>GlobalKeyboardListener</code> (<code>desktop/keyboard_listener.py</code>)
+            using <code>pynput</code> and Win32 low-level keyboard filtering strictly in volatile memory to detect your
+            configured push-to-talk shortcut (default <code>Alt</code> hold) or hands-free toggle shortcut (default
+            <code>Alt + W</code>).
+          </p>
+          <p>
+            Key events are compared in RAM solely against your configured trigger keys to start or stop dictation. YVox is
+            <strong>not</strong> a keylogger: general keystrokes are never recorded, stored on disk, logged to files, or
+            transmitted over any network.
+          </p>
+        </section>
+
+        <section id="sec-14" class="policy-section">
+          <h2><span class="section-num">14</span>Data Security</h2>
+          <ul>
+            <li>
+              <strong>Strict MV3 Content Security Policy:</strong> Enforces
+              <code>script-src 'self' 'wasm-unsafe-eval'; object-src 'self';</code> with all JavaScript and WebAssembly
+              execution bundled locally inside the signed Chrome extension package.
+            </li>
+            <li>
+              <strong>Loopback-Only IPC:</strong> Native Messaging and companion TCP sockets bind exclusively to
+              <code>127.0.0.1</code> (localhost) and are not exposed to external networks.
+            </li>
+            <li>
+              <strong>Minimal Logging:</strong> Desktop logs redact transcript contents and record only character/word counts.
+            </li>
+          </ul>
+        </section>
+
+        <section id="sec-15" class="policy-section">
+          <h2><span class="section-num">15</span>User Privacy Rights</h2>
+          <p>Because YVox stores preferences and model weights locally under your control, you can exercise full control at any time:</p>
+          <ul>
+            <li>
+              <strong>Access &amp; Modify:</strong> Inspect or change your shortcuts, microphone selection, optional first
+              name, and custom vocabulary directly in the YVox popup, setup page, or
+              <code>%APPDATA%\VoiceType\settings.json</code>.
+            </li>
+            <li>
+              <strong>Withdraw Permission:</strong> Revoke microphone permission anytime via Chrome Settings &rarr; Privacy
+              and security &rarr; Site settings (or the extension's site access settings).
+            </li>
+            <li>
+              <strong>Delete All Data:</strong> Uninstall the extension from <code>chrome://extensions</code> (or clear
+              extension storage) to remove <code>chrome.storage.local</code> and the <code>parakeet-cache-db</code>
+              IndexedDB cache, and delete <code>%APPDATA%\VoiceType</code> on Windows to remove companion settings and logs.
+            </li>
+          </ul>
+        </section>
+
+        <section id="sec-16" class="policy-section">
+          <h2><span class="section-num">16</span>Children's Privacy</h2>
+          <p>
+            YVox — (YK) is a general productivity and voice-typing utility not directed toward children under the age of 13
+            (or the applicable minimum age in your jurisdiction). YVox does not knowingly collect personal information
+            from children on any developer servers.
+          </p>
+        </section>
+
+        <section id="sec-17" class="policy-section">
+          <h2><span class="section-num">17</span>Changes to the Privacy Policy</h2>
+          <p>
+            If future updates to YVox — (YK) modify microphone handling, speech engines, external endpoints, or browser
+            permissions, this Privacy Policy will be updated before or alongside the release and the Effective Date below
+            will be updated accordingly.
+          </p>
+        </section>
+
+        <section id="sec-18" class="policy-section">
+          <h2><span class="section-num">18</span>Developer Contact Information</h2>
+          <p>
+            If you have questions, privacy inquiries, or data deletion requests regarding <strong>YVox — (YK)</strong>,
+            please contact the developer directly:
+          </p>
+          <ul>
+            <li><strong>Developer:</strong> Yaswanth Kandikattu</li>
+            <li><strong>Email:</strong> <a href="mailto:yaswanthk.work@gmail.com">yaswanthk.work@gmail.com</a></li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/YaswanthKandikattu01" target="_blank" rel="noopener noreferrer">github.com/YaswanthKandikattu01</a></li>
+          </ul>
+        </section>
+
+        <section id="sec-19" class="policy-section">
+          <h2><span class="section-num">19</span>Effective Date</h2>
+          <p>
+            <strong>Effective Date:</strong> December 18, 2026<br />
+            This Privacy Policy applies to <strong>YVox — (YK)</strong> Chrome Extension version <code>1.0.0</code> and the
+            associated Windows Companion application.
+          </p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p><strong>YVox — (YK)</strong> &middot; Voice Typing Extension &amp; Windows Companion</p>
+    <p>Developed by Yaswanth Kandikattu (<a href="mailto:yaswanthk.work@gmail.com">yaswanthk.work@gmail.com</a>) &middot; MIT License</p>
+  </footer>
+</body>
+</html>
